@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>[Your Name] — Robotics</title>
+<title>Haoqin (Lily) Zhang — Robotics</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
@@ -14,8 +14,8 @@
   <!-- ===== SIDEBAR (desktop) / TOP BAR (mobile) ===== -->
   <header class="sidebar">
     <div class="sidebar-inner">
-      <a href="#home" class="sidebar-name">[Your Name]</a>
-      <p class="sidebar-tagline">[Control systems · Learned methods]</p>
+      <a href="#home" class="sidebar-name">Haoqin (Lily) Zhang</a>
+      <p class="sidebar-tagline">Force &amp; contact perception · Dexterous manipulation</p>
 
       <nav class="sidebar-nav" aria-label="Section navigation">
         <a href="#about">About</a>
@@ -27,9 +27,9 @@
       </nav>
 
       <div class="sidebar-links">
-        <a href="#">[GitHub]</a>
-        <a href="#">[Google Scholar]</a>
-        <a href="#">[LinkedIn]</a>
+        <a href="https://github.com/lilyzhq">GitHub</a>
+        <a href="#">Google Scholar</a>
+        <a href="https://www.linkedin.com/in/haoqin-lily-zhang">LinkedIn</a>
       </div>
     </div>
   </header>
@@ -40,11 +40,16 @@
     <!-- ---------- HOME / ABOUT ---------- -->
     <section id="home" class="section section-hero">
       <p class="eyebrow-line" aria-hidden="true"></p>
-      <h1>[Your Name]</h1>
-      <p class="hero-role">[Program, e.g. "BSE/MSE, Mechanical Engineering & Robotics — University of Pennsylvania"]</p>
+      <h1>Haoqin (Lily) Zhang</h1>
+      <p class="hero-role">
+        M.S.E. in Robotics, Accelerated Master's Program — University of Pennsylvania<br>
+        B.S.E. in Mechanical Engineering and Applied Mechanics — University of Pennsylvania<br>
+        Minor in Computer Science; Engineering Entrepreneurship
+      </p>
       <p class="hero-summary">
-        [One or two sentences: what you work on and the throughline of your research —
-        e.g. bridging classical control with learned methods for contact-rich manipulation.]
+        I work on recovering force and contact information from a robot's own proprioceptive
+        signals — motor position, velocity, and current — toward compliant, force-aware
+        manipulation on multi-fingered hands.
       </p>
     </section>
 
@@ -53,13 +58,22 @@
     <section id="about" class="section">
       <h2>About</h2>
       <p>
-        [Short bio paragraph — background, current lab/affiliation, what draws you to
-        this research area. 3–5 sentences, written for a faculty reader skimming quickly.]
+        I'm an Accelerated Master's student in Robotics at the University of Pennsylvania
+        (GRASP Lab), building on a B.S.E. in Mechanical Engineering and Applied Mechanics
+        with minors in Computer Science and Engineering Entrepreneurship. In the Figueroa
+        Robotics Lab, I work on extracting force and contact information from proprioceptive
+        signals alone for compliant, force-aware manipulation on multi-fingered hands. I also
+        TA Penn's Data Structures &amp; Algorithms course and build robotic systems through
+        Penn Aerial Robotics and course-based manipulation projects.
       </p>
       <ul class="fact-list">
-        <li><span class="fact-label">Affiliation</span> [Lab / Department]</li>
-        <li><span class="fact-label">Advisor</span> [Name]</li>
-        <li><span class="fact-label">Based in</span> [City]</li>
+        <li><span class="fact-label">Affiliation</span> Figueroa Robotics Lab, GRASP Lab — University of Pennsylvania</li>
+        <li><span class="fact-label">Advisor</span> Prof. Nadia Figueroa</li>
+        <li><span class="fact-label">Based in</span> Philadelphia, PA</li>
+        <li><span class="fact-label">Programming</span> Python, Java, Arduino (proficient); MATLAB (Simulink), C, C++ (project-level)</li>
+        <li><span class="fact-label">Tools</span> SolidWorks, OnShape, Fusion 360, 3D printing, laser cutting (proficient); Linux, ROS, PyTorch, MuJoCo, Gazebo, soldering (project-level)</li>
+        <li><span class="fact-label">Robots</span> Franka Research 3, Franka Panda</li>
+        <li><span class="fact-label">Languages</span> English, Chinese (native-level bilingual)</li>
       </ul>
     </section>
 
@@ -69,25 +83,50 @@
     <section id="research" class="section">
       <h2>Research</h2>
       <p class="section-intro">
-        [1–2 sentence framing statement for your research identity — the connective
-        thread across your projects, e.g. classical control ↔ learned methods.]
+        My work centers on recovering force and contact information from a robot's own
+        proprioceptive signals, and on the material behavior of soft robotic structures —
+        both in service of more compliant, force-aware physical interaction.
       </p>
 
       <article class="research-block">
-        <h3>[Research thread 1 — e.g. "Contact & Force Perception"]</h3>
+        <h3>Force Perception for Contact-Rich Manipulation</h3>
         <p>
-          [What problem this addresses, your specific contribution, and why it matters.
-          Keep this to a tight paragraph — this is a summary, not the paper.]
+          Targeting sensor-free force perception for contact-rich manipulation on a 12-DoF
+          three-fingered robotic hand (4 motors per finger), estimating contact-force vectors
+          and contact locations purely from motor position, velocity, and current readings for
+          downstream compliance and force-aware control. I designed and assembled the motor
+          mounts and motor-to-end-effector interfaces, and built multi-rate sensor pipelines
+          for noise filtering and time alignment. After finding a single invertible model
+          inaccurate, I evaluated multiple candidate structures and learned separate forward
+          and backward current-torque mappings — a forward model to infer joint torque from
+          measured current/velocity, and a backward model to compute commanded motor current
+          from desired torque. I augmented the robot-state regressor with static and viscous
+          friction terms and performed data-driven system identification across the full
+          12-DoF hand, validating gravity compensation on hardware (stable floating-finger
+          hold with no sagging or over-actuation) and full-hand system-ID accuracy via
+          hanging-weight ground-truth tests — achieving &lt;1.2% force-magnitude error
+          hand-wide and &gt;94% contact-location accuracy at the fingertip. I also generated
+          excitation trajectories for system-identification experiments and used per-motor
+          RMSE cross-validation to guard against overfitting.
         </p>
-        <p class="research-meta">[Lab name] · [Collaborators] · [Status: in progress / preprint incoming]</p>
+        <p class="research-meta">Figueroa Robotics Lab, GRASP Lab · Advisor: Prof. Nadia Figueroa · Oct 2025 – Present</p>
       </article>
 
       <article class="research-block">
-        <h3>[Research thread 2 — e.g. "Dexterous Manipulation for Object Digitization"]</h3>
+        <h3>Soft Thin-Film Fabrication for On-Liquid Walkable Robots</h3>
         <p>
-          [What problem this addresses, your specific contribution, and why it matters.]
+          Developed a thin-film fabrication process for soft membranes that locomote across a
+          liquid surface by changing shape under heat. After finding that films fabricated on
+          solid substrates were prone to damage during transfer to liquid, I designed a
+          comparative experiment validating that liquid-substrate fabrication matched the
+          wetting behavior and equilibrium thickness of solid-substrate films — motivating the
+          group's move to direct liquid-substrate manufacturing. I characterized the
+          heat-induced deformation that propels the film across the water surface, and devised
+          a pull-up transfer and 3D optical profilometry approach to quantify film thickness,
+          alongside puncture and adhesion (peeling) testing to characterize structural
+          integrity.
         </p>
-        <p class="research-meta">[Team / course] · [Status]</p>
+        <p class="research-meta">Xu Research Group · Advisor: Prof. Baoxing Xu · Oct 2023 – May 2024</p>
       </article>
     </section>
 
@@ -96,28 +135,31 @@
     <!-- ---------- PROJECTS ---------- -->
     <section id="projects" class="section">
       <h2>Projects</h2>
-      <p class="section-intro">[Lighter-weight work — competitions, coursework, TA-adjacent builds.]</p>
+      <p class="section-intro">Lighter-weight work — competitions, coursework, and club builds.</p>
 
       <div class="project-grid">
         <article class="project-card">
-          <h3>[Project name]</h3>
-          <p class="project-meta">[Timeframe · Role]</p>
-          <p>[One or two sentences on what it was and your contribution.]</p>
-          <a href="#" class="project-link">[Link / writeup →]</a>
+          <h3>Autonomous Following Cloud Drone</h3>
+          <p class="project-meta">Mar 2026 – May 2026 · MEAM Machine Project</p>
+          <p>Built a cotton-augmented blimp autonomy stack: a physics-derived dynamics model from device geometry, a PID/PD controller with motor-lag compensation and per-pin PWM calibration, and validation across circle, waypoint, and randomized trajectory simulations. Also built the power-distribution hardware and integrated onboard AprilTag/IMU sensing.</p>
         </article>
 
         <article class="project-card">
-          <h3>[Project name]</h3>
-          <p class="project-meta">[Timeframe · Role]</p>
-          <p>[One or two sentences on what it was and your contribution.]</p>
-          <a href="#" class="project-link">[Link / writeup →]</a>
+          <h3>Trail-Mix Service Robot: Serve-Cup Module</h3>
+          <p class="project-meta">Jan 2026 – May 2026 · MEAM 5200 Final Project</p>
+          <p>Built the autonomous cup-serving subsystem for a multi-team Franka Panda service robot — state detection, pick-and-place, static-obstacle-aware waypoint planning, and ordered slot placement — integrated via a ROS pub/sub scheduler. Achieved 100% success across 5 internal tests in the fully-integrated final demo.</p>
         </article>
 
         <article class="project-card">
-          <h3>[Project name]</h3>
-          <p class="project-meta">[Timeframe · Role]</p>
-          <p>[One or two sentences on what it was and your contribution.]</p>
-          <a href="#" class="project-link">[Link / writeup →]</a>
+          <h3>Leviathan Fuselage Design</h3>
+          <p class="project-meta">Sept 2024 – Present · Penn Aerial Robotics</p>
+          <p>Co-lead fuselage and tailboom design through manufacturing for a 10+ person subteam. Ran structural load analysis and FEA validation for preliminary sizing, and authored the fuselage section of the technical design report — earning 3rd place presentation and 5th place overall design at SAE Aero West.</p>
+        </article>
+
+        <article class="project-card">
+          <h3>Discovery Speedway Modular Car</h3>
+          <p class="project-meta">Jan 2024 – May 2024 · Virginia Discovery Museum Re-design</p>
+          <p>Designed modular cars for the museum's Automoblox exhibit (ages 3–8) with a 6-person team — from user interviews and concept generation through CAD, 3D printing, and woodworking. The final design is in active use at the museum.</p>
         </article>
       </div>
     </section>
@@ -130,7 +172,7 @@
 
       <!-- Placeholder slot: swap this block out once the preprint is live -->
       <div class="pub-placeholder">
-        <p>[Preprint forthcoming — mid-October 2026]</p>
+        <p>No publications yet — this space will be updated as work is submitted.</p>
       </div>
 
       <!-- Template for a live entry — duplicate this block per paper once ready -->
@@ -152,8 +194,8 @@
     <!-- ---------- CV ---------- -->
     <section id="cv" class="section">
       <h2>CV</h2>
-      <p>[One line pointing to the download.]</p>
-      <a href="#" class="cv-download">[Download CV (PDF) →]</a>
+      <p>Reach out by email below for a full copy of my current CV.</p>
+      <a href="mailto:zhlily@engineering.upenn.edu?subject=Resume%20Request" class="cv-download">Request my CV via email →</a>
     </section>
 
     <div class="rule" role="presentation"></div>
@@ -161,12 +203,12 @@
     <!-- ---------- CONTACT ---------- -->
     <section id="contact" class="section section-contact">
       <h2>Contact</h2>
-      <p>[email@domain.edu]</p>
-      <p class="contact-note">[Optional: one line on what you're looking for — e.g. "Applying to PhD programs for Fall 2027."]</p>
+      <p><a href="mailto:zhlily@engineering.upenn.edu">zhlily@engineering.upenn.edu</a></p>
+      <p class="contact-note">Currently reaching out to research groups for PhD opportunities in robotics — feel free to get in touch.</p>
     </section>
 
     <footer class="footer">
-      <p>[Your Name] · Last updated [Month Year]</p>
+      <p>Haoqin (Lily) Zhang · Last updated September 2026</p>
     </footer>
 
   </main>
