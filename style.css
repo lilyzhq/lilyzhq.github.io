@@ -33,10 +33,13 @@ body {
 a { color: var(--accent); text-decoration: none; }
 a:hover { text-decoration: underline; }
 
+/* ---------- centered layout: sidebar + column sit together in the middle ---------- */
+body { --offset: max(0px, calc((100vw - var(--sidebar-width) - 860px - 6rem) / 2)); }
+
 /* ---------- sidebar ---------- */
 .sidebar {
   position: fixed;
-  top: 0; left: 0;
+  top: 0; left: var(--offset);
   width: var(--sidebar-width);
   height: 100vh;
   padding: 3.2rem 2rem;
@@ -60,7 +63,7 @@ a:hover { text-decoration: underline; }
 
 /* ---------- main column ---------- */
 .content {
-  margin-left: var(--sidebar-width);
+  margin-left: calc(var(--offset) + var(--sidebar-width));
   padding: 4.5rem 3rem 5rem;
   max-width: calc(var(--content-max) + 6rem);
 }
