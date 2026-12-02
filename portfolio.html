@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Portfolio · Haoqin (Lily) Zhang</title>
+<meta name="description" content="Research, design, and build portfolio of Haoqin (Lily) Zhang.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="page-portfolio">
+
+  <header class="sidebar">
+    <div class="sidebar-inner">
+      <a href="index.html" class="sidebar-name">Haoqin (Lily) Zhang</a>
+      <p class="sidebar-tagline">Dexterous Manipulation · Contact Estimation · Robot Learning</p>
+
+      <nav class="sidebar-nav" aria-label="Site">
+        <a href="index.html#research">Research</a>
+        <a href="index.html#publications">Publications</a>
+        <a href="portfolio.html" aria-current="page">Portfolio</a>
+        <a href="index.html#contact">Contact</a>
+      </nav>
+
+      <div class="sidebar-links">
+        <a href="mailto:zhlily@engineering.upenn.edu">Email</a>
+        <a href="https://github.com/lilyzhq">GitHub</a>
+        <a href="https://www.linkedin.com/in/haoqin-lily-zhang">LinkedIn</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="content">
+    <section>
+      <h1>Portfolio</h1>
+      <p class="muted">Research, design, and build work from Penn and UVA.</p>
+
+      <div class="filters" role="group" aria-label="Filter projects">
+        <button type="button" data-filter="all" aria-pressed="true">All</button>
+        <button type="button" data-filter="research" aria-pressed="false">Research</button>
+        <button type="button" data-filter="build" aria-pressed="false">Design &amp; Build</button>
+        <button type="button" data-filter="labs" aria-pressed="false">Engineering Labs</button>
+      </div>
+
+      <div class="grid">
+
+        <!-- ================= RESEARCH ================= -->
+
+        <!-- Paper in preparation: kept high-level on purpose, no figures -->
+        <article class="card" data-cat="research" id="maxcc">
+          <figure class="thumb" data-label="Contact sensing from proprioception alone"></figure>
+          <h3>Proprioceptive Contact Estimation for a Robotic Hand</h3>
+          <p class="meta">Figueroa Robotics Lab · 2025 – present · in preparation</p>
+          <p class="desc">Making a highly geared robotic hand compliant and contact-aware using proprioception alone.</p>
+          <p class="tags">System identification · Compliance · Contact estimation</p>
+          <p class="meta">Paper not yet published, so no figures for now.</p>
+        </article>
+
+        <article class="card" data-cat="research" id="carpo">
+          <figure class="thumb" data-label="Carpo"><img src="assets/portfolio/carpo.jpg" alt="sEMG wristband on the forearm while a finger presses an F/T sensor" onerror="this.remove()"><img src="assets/portfolio/carpo-glove.jpg" alt="Tactile glove and F/T sensor data collection" onerror="this.remove()"></figure>
+          <h3>Carpo: Wearable Data Collection for Robot Hands</h3>
+          <p class="meta">Senior Design · Advisors: Michael Posa &amp; Pratik Chaudhari · 2026 – present</p>
+          <p class="desc">A surface electromyography (sEMG) wristband for estimating full fingertip force, including shear, as a supervision signal for learning dexterous manipulation.</p>
+          <p class="tags">sEMG · Force estimation · Data collection</p>
+          <details>
+            <summary>More</summary>
+            <p>I designed our data-collection protocol of single-finger presses and rubs on an F/T sensor. After initial trials revealed strong sensitivity to band placement, I repeated the protocol at four band rotations. On held-out single-user data, our model predicted shear magnitude with 0.25N RMSE for pushes peaking near 2N.</p>
+          </details>
+        </article>
+
+        <article class="card" data-cat="research" id="tactile-grasping">
+          <figure class="thumb" data-label="Grasping unknown objects by touch"><img src="assets/portfolio/grasp.gif" alt="Grasping in MuJoCo" onerror="this.remove()"></figure>
+          <h3>Tactile-Feedback Grasping of Unknown Objects</h3>
+          <p class="meta">MEAM 5170 · Fall 2026 · in progress</p>
+          <p class="desc">Grasping unknown objects through convex optimization, with object properties estimated online from touch.</p>
+          <p class="tags">SOCP · Estimation · MuJoCo</p>
+          <details>
+            <summary>More</summary>
+            <p>Reformulates multi-finger grasping (an MPCC) as a convex SOCP by fixing the contact mode under sticking and quasi-static assumptions. Estimates object mass and CoM online via regularized least squares, and friction bounds via tactile stick/slip detection, benchmarked in MuJoCo against fixed-force grasping.</p>
+          </details>
+        </article>
+
+        <article class="card" data-cat="research" id="thin-films">
+          <figure class="thumb" data-label="Soft films that move across water"><img src="assets/portfolio/films.jpg" alt="Fabricated thin film in a dish" onerror="this.remove()"></figure>
+          <h3>Soft Thin Films for On-Liquid Walkable Robots</h3>
+          <p class="meta">Xu Research Group, UVA · 2023 – 2024</p>
+          <p class="desc">Fabrication and characterization of thermally driven bilayer films for on-water locomotion.</p>
+          <p class="tags">Fabrication · Profilometry</p>
+          <details>
+            <summary>More</summary>
+            <p>Established thin-film fabrication protocols and isolated parameters controlling membrane uniformity and defects. Showed via wetting and thickness experiments that liquid-fabricated films match solid-fabricated ones, avoiding transfer fracture. Characterized thermally driven 3D deformation of bilayer films using profilometry and peel-adhesion tests.</p>
+          </details>
+        </article>
+
+        <!-- ================= DESIGN & BUILD ================= -->
+
+        <article class="card" data-cat="build" id="remix-racers">
+          <figure class="thumb" data-label="Remix Racers"><img src="assets/portfolio/racers.gif" alt="Different builds of the modular wooden car" onerror="this.remove()"></figure>
+          <h3>Remix Racers: Modular Cars for a Children’s Museum</h3>
+          <p class="meta">Virginia Discovery Museum · Spring 2024</p>
+          <p class="desc">A customizable, modular car with interchangeable pieces for the museum’s Automoblox exhibit, for kids aged 3–8.</p>
+          <p class="tags">User research · CAD · Prototyping · Woodworking</p>
+          <details>
+            <summary>More</summary>
+            <p>Conducted client and user interviews, reviewed regulations, and benchmarked designs to generate 60+ concepts. The final car is a base plate with permanently attached wheels and three interchangeable top pieces held by shape-to-shape matching and embedded magnets, for 1,470 possible car designs. In live testing at the museum, over 30 kids played with the cars, the longest playtime was 19 minutes, and no cars were damaged.</p>
+          </details>
+        </article>
+
+        <article class="card" data-cat="build" id="cloud-drone">
+          <figure class="thumb" data-label="A blimp that follows its target"><video src="assets/portfolio/blimp.mp4" poster="assets/portfolio/blimp-poster.jpg" autoplay muted loop playsinline aria-label="Blimp following a person down a hallway"></video></figure>
+          <h3>Autonomous Cloud Drone</h3>
+          <p class="meta">MEAM Machine Project · Spring 2026</p>
+          <p class="desc">A cotton-augmented blimp with a physics-derived four-motor dynamics model and a PID/PD controller with motor-lag compensation.</p>
+          <p class="tags">Controls · System identification · Embedded</p>
+          <details>
+            <summary>More</summary>
+            <p>Tuned the controller on circle, waypoint, and random trajectories. Characterized motor thrust via single-motor system identification and built per-pin speed-to-PWM maps. Built and soldered power-distribution hardware, including an RC-timed NPN switching circuit for ESC power-up sequencing, and integrated onboard AprilTag and IMU sensing.</p>
+          </details>
+        </article>
+
+        <article class="card" data-cat="build" id="trail-mix">
+          <figure class="thumb" data-label="Trail-Mix Robot"><video src="assets/portfolio/trailmix.mp4" poster="assets/portfolio/trailmix-poster.jpg" autoplay muted loop playsinline aria-label="Franka picking up a filled cup and placing it in its slot, sped up 3x"></video></figure>
+          <h3>Trail-Mix Service Robot: Serve-Cup Module</h3>
+          <p class="meta">MEAM 5200 · Spring 2026</p>
+          <p class="desc">The cup-serving module for a multi-team Franka Panda robot: cup-state detection, pick-and-place, and ordered slot placement.</p>
+          <p class="tags">Franka · Pick-and-place · ROS</p>
+          <details>
+            <summary>More</summary>
+            <p>Built a gripper-width heuristic to distinguish two initial cup states, and slot-parameterized trajectories with an IK calibration utility for anti-spill motion. Integrated with a ROS mid-level scheduler via pub/sub, achieving 100% success over 5 tests of the fully integrated system.</p>
+          </details>
+        </article>
+
+        <article class="card" data-cat="build" id="fuselage">
+          <figure class="thumb" data-label="Airframe for a 40+lb competition aircraft"><img src="assets/portfolio/leviathan.jpg" alt="Penn Aerial Robotics team with the aircraft" onerror="this.remove()"><img src="assets/portfolio/leviathan-build.jpg" alt="Lily with the aircraft in the shop" onerror="this.remove()"><img src="assets/portfolio/leviathan-cad.jpg" alt="Leviathan airframe CAD" onerror="this.remove()"></figure>
+          <h3>Leviathan Fuselage Design</h3>
+          <p class="meta">Penn Aerial Robotics · SAE Aero Design West</p>
+          <p class="desc">Co-led fuselage and tailboom design to manufacturing for a 10+ person subteam.</p>
+          <p class="tags">Structural analysis · FEA · CAD · Fabrication</p>
+          <details>
+            <summary>More</summary>
+            <p>Performed hand calculations for multi-condition structural loads and FEA validation for preliminary sizing, optimizing low-stress regions with truss cutouts to reduce airframe weight. Designed skins, formers, payload integration, and the tailboom truss, and developed laser-cut jigs for repeatable fabrication. Authored the fuselage section of the design report; the team earned 3rd place presentation and 5th overall.</p>
+          </details>
+        </article>
+
+
+        <!-- ================= ENGINEERING LABS ================= -->
+
+        <article class="card" data-cat="labs" id="vawt">
+          <figure class="thumb" data-label="Wind Turbine"><video src="assets/portfolio/vawt.mp4" poster="assets/portfolio/vawt-poster.jpg" autoplay muted loop playsinline aria-label="Full-scale wind turbine spinning"></video></figure>
+          <h3>Vertical-Axis Wind Turbine</h3>
+          <p class="meta">MEAM 3470 · Fall 2025</p>
+          <p class="desc">Design, fabrication, wind tunnel testing, and performance evaluation of a Savonius-based wind turbine.</p>
+          <p class="result">Scaled up 5.32× · 4:1 gear ratio, 10Ω load · ~3.49W predicted</p>
+          <details>
+            <summary>More</summary>
+            <p>Three small-scale rotors were 3D printed and wind-tunnel tested; the deep-pitched design was selected and scaled to full size.</p>
+          </details>
+        </article>
+
+        <article class="card" data-cat="labs" id="bungee">
+          <figure class="thumb" data-label="Bungee Cord"><video src="assets/portfolio/bungee.mp4" poster="assets/portfolio/bungee-poster.jpg" autoplay muted loop playsinline aria-label="Test-day drop toward the target"></video></figure>
+          <h3>Modular Bungee Cord</h3>
+          <p class="meta">MEAM 3470 · Fall 2025</p>
+          <p class="desc">A cord of string and rubber bands, with a model predicting performance across jumper mass, drop height, and maximum acceleration.</p>
+          <p class="result">Cubic rubber-band model extended to series–parallel cords</p>
+        </article>
+
+        <article class="card" data-cat="labs" id="launcher">
+          <figure class="thumb" data-label="Ballista Launcher"><video src="assets/portfolio/launcher-full.mp4" poster="assets/portfolio/launcher-full-poster.jpg" autoplay muted loop playsinline aria-label="Full launch: ball passes between the two strings and lands on the target, slowed down"></video><video src="assets/portfolio/launcher.mp4" poster="assets/portfolio/launcher-poster.jpg" autoplay muted loop playsinline aria-label="Launched ball landing, slowed down"></video></figure>
+          <h3>Ballista Launcher</h3>
+          <p class="meta">MEAM 2480 · Spring 2025</p>
+          <p class="desc">A model that predicts the launch energy and angle needed to send a ball through a hole in a wall and onto a target, with the course revealed only an hour before competition.</p>
+          <p class="result">Ball passed cleanly through the hole and hit the target line</p>
+          <details>
+            <summary>More</summary>
+            <p>The launcher-to-wall distance, hole height, and target distance were announced an hour before competition, so we built a drag model and optimizer that takes these as inputs and outputs the launch energy and angle. To carry out what the model predicts, we designed a ballista whose energy and launch angle can both be set mechanically, chosen over a catapult for adjustability.</p>
+          </details>
+        </article>
+
+        <article class="card" data-cat="labs" id="water-tower">
+          <figure class="thumb" data-label="Water Tower"><img src="assets/portfolio/tower.jpg" alt="Constructed water tower" onerror="this.remove()"><video src="assets/portfolio/tower-race.mp4" poster="assets/portfolio/tower-race-poster.jpg" muted loop playsinline aria-label="Competition day, sped up 6x"></video></figure>
+          <h3>Water Tower &amp; Nozzle</h3>
+          <p class="meta">MEAM 3470 · Fall 2025</p>
+          <p class="desc">An integrated water tower system, designed with buckling FEA and Bernoulli analysis, driving a nozzle for a head-to-head hose competition.</p>
+          <p class="result">2m tower sustaining a 10L water volume</p>
+        </article>
+
+        <article class="card" data-cat="labs" id="heat-engine">
+          <figure class="thumb" data-label="Thrust from evaporating butane"><img src="assets/portfolio/rocket.jpg" alt="Water–butane rocket" onerror="this.remove()"></figure>
+          <h3>Water–Butane Rocket</h3>
+          <p class="meta">MEAM 2480 · Spring 2025</p>
+          <p class="desc">A model predicting the lift of a butane-driven water rocket from the water-bath temperature and the mass being lifted.</p>
+          <p class="result">Ideal-gas model calibrated with measured efficiency</p>
+        </article>
+
+      </div>
+    </section>
+
+    <footer class="footer">Haoqin (Lily) Zhang · Last updated December 2026</footer>
+  </main>
+
+  <script>
+    const buttons = document.querySelectorAll('.filters button');
+    const cards = document.querySelectorAll('.card');
+    buttons.forEach(btn => btn.addEventListener('click', () => {
+      const f = btn.dataset.filter;
+      buttons.forEach(b => b.setAttribute('aria-pressed', b === btn ? 'true' : 'false'));
+      cards.forEach(c => { c.hidden = !(f === 'all' || c.dataset.cat === f); });
+    }));
+    // Cover slideshows: any .thumb with more than one image/video gets arrows + dots
+    document.querySelectorAll('.thumb').forEach(t => {
+      const slides = [...t.querySelectorAll(':scope > img, :scope > video')];
+      if (slides.length < 2) return;
+      let i = 0;
+      const dots = document.createElement('div'); dots.className = 'dots';
+      slides.forEach(() => dots.appendChild(document.createElement('span')));
+      const show = n => {
+        i = (n + slides.length) % slides.length;
+        slides.forEach((s, k) => {
+          s.classList.toggle('on', k === i);
+          if (s.tagName === 'VIDEO') { if (k === i) { s.currentTime = 0; s.play().catch(() => {}); } else s.pause(); }
+        });
+        [...dots.children].forEach((d, k) => d.classList.toggle('on', k === i));
+      };
+      const mk = (cls, label, txt, step) => {
+        const b = document.createElement('button');
+        b.className = 'nav ' + cls; b.type = 'button'; b.setAttribute('aria-label', label); b.textContent = txt;
+        b.addEventListener('click', e => { e.stopPropagation(); show(i + step); });
+        return b;
+      };
+      t.classList.add('multi');
+      t.append(mk('prev', 'Previous image', '\u2039', -1), mk('next', 'Next image', '\u203A', 1), dots);
+      let x0 = null;
+      t.addEventListener('touchstart', e => { x0 = e.touches[0].clientX; }, { passive: true });
+      t.addEventListener('touchend', e => {
+        if (x0 === null) return; const dx = e.changedTouches[0].clientX - x0; x0 = null;
+        if (Math.abs(dx) > 30) show(i + (dx < 0 ? 1 : -1));
+      });
+      show(0);
+    });
+    if (location.hash) {
+      const d = document.querySelector(location.hash + ' details');
+      if (d) d.open = true;
+    }
+  </script>
+</body>
+</html>
