@@ -74,14 +74,7 @@
           <h3>Tactile Grasp-Force Optimization Under Object Uncertainty</h3>
           <p class="meta">MEAM 5170 · Fall 2026</p>
           <p class="desc">A LEAP hand lifts and carries a cup of unknown mass, center of mass and friction in MuJoCo, choosing fingertip forces with a convex program driven by tactile feedback.</p>
-          <p class="result">61/61 stationary and 61/61 transport trials under tactile noise, up from 0/21</p>
           <p class="tags">Convex optimization · Online estimation · Tactile sensing · MuJoCo</p>
-          <details>
-            <summary>More</summary>
-            <p>We reduce the full contact dynamics, a nonconvex complementarity problem, to a second-order cone program by fixing the contact mode to in contact and sticking. Each step then only chooses fingertip forces inside the friction cones and below the crush limit. The grasp runs in four phases (approach, preload with a feasibility check, lift-off, hold), while tactile data tighten friction bounds and estimate mass and center of mass online.</p>
-            <p>The first controller held the cup in none of 21 trials. Two changes fixed it. Coordinating the lift-off squeeze across fingers stopped unbalanced forces from pushing the cup, and averaging contact locations in the fingertip frame removed fake shear that grew with the squeeze. A budget-matched test showed that balance, not extra force, made the difference.</p>
-            <p>All results are in simulation. AI tools assisted with coding, debugging and figures.</p>
-          </details>
         </article>
 
         <article class="card" data-cat="research" id="thin-films">
