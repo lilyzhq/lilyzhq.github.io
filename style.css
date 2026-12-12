@@ -127,6 +127,7 @@ p  { margin: 0 0 0.9rem; }
 .strip a:hover { text-decoration: none; color: var(--accent); }
 .strip .thumb::before { font-size: 0.95rem; padding: 0.8rem; }
 .strip h3 { font-size: 0.95rem; font-weight: 500; margin-top: 0.6rem; }
+.more-link { font-size: 1rem; font-weight: 500; margin-top: 0.2rem; }
 
 /* ---------- portfolio: filters ---------- */
 .filters { display: flex; flex-wrap: wrap; gap: 1.5rem; margin: 1.4rem 0 2.4rem; font-size: 0.9rem; }
