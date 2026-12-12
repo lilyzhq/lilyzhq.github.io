@@ -122,11 +122,11 @@ p  { margin: 0 0 0.9rem; }
 .entry p { font-size: 0.95rem; margin-bottom: 0.3rem; }
 
 /* ---------- home: project strip ---------- */
-.strip { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1.2rem; margin-bottom: 1.1rem; }
+.strip { display: grid; grid-template-columns: repeat(2, 1fr); gap: 1.6rem 1.4rem; margin-bottom: 1.1rem; }
 .strip a { color: var(--ink); }
 .strip a:hover { text-decoration: none; color: var(--accent); }
 .strip .thumb::before { font-size: 0.95rem; padding: 0.8rem; }
-.strip h3 { font-size: 0.88rem; font-weight: 500; margin-top: 0.55rem; }
+.strip h3 { font-size: 0.95rem; font-weight: 500; margin-top: 0.6rem; }
 
 /* ---------- portfolio: filters ---------- */
 .filters { display: flex; flex-wrap: wrap; gap: 1.5rem; margin: 1.4rem 0 2.4rem; font-size: 0.9rem; }
@@ -176,7 +176,7 @@ p  { margin: 0 0 0.9rem; }
   h1 { font-size: 1.8rem; }
 }
 
-@media (max-width: 560px) { .grid { grid-template-columns: 1fr; } }
+@media (max-width: 560px) { .grid, .strip { grid-template-columns: 1fr; } }
 
 a:focus-visible, button:focus-visible, summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
